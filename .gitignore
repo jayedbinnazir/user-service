@@ -1,0 +1,19 @@
+# Binaries
+bin/
+dist/
+
+# Logs
+*.log
+
+# Env
+.env
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Go
+coverage.out
